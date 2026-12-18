@@ -1,0 +1,3 @@
+# Mitelman pairs not added to the COSMIC fusion export (either gene order)
+# Adjacent genes on chr17; JuLI calls here are small intragenic events in ETV4
+DHX8	ETV4
